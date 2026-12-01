@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A56Cam</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_short">⚙</string>
+    <string name="take_photo">Take photo</string>
+    <string name="need_camera">A56Cam needs the camera permission to work.</string>
+    <string name="no_camera">No camera found.</string>
+    <string name="hold_still">Hold still…</string>
+    <string name="hold_still_night">Night mode: hold still (%1$d photos)…</string>
+    <string name="processing">Processing…</string>
+    <string name="no_frames">No photos were received from the camera.</string>
+    <string name="saved">Saved (%1$d photos mixed, %2$.1f s)</string>
+    <string name="out_of_memory">Not enough memory. Try fewer photos per burst in Settings.</string>
+</resources>

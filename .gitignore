@@ -12,3 +12,10 @@ resources.arsc
 
 # Files made locally from the APK (rebuild them with scripts/).
 evidence/
+
+# Android / Gradle build output
+.gradle/
+build/
+local.properties
+*.keystore
+*.jks
