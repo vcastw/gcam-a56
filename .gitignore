@@ -1,0 +1,14 @@
+# Binaries and proprietary content (Google / BSG): never commit these.
+apk/
+extract/
+tools/
+*.apk
+*.apks
+*.xapk
+*.dex
+*.so
+*.tflite*
+resources.arsc
+
+# Files made locally from the APK (rebuild them with scripts/).
+evidence/

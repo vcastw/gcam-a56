@@ -1,0 +1,158 @@
+# GCam A56
+
+**Better photos for the Samsung Galaxy A56 using Google Camera (GCam).**
+
+This project is free and open source. It explains, step by step, how to install a
+special version of the Google Camera app on the **Samsung Galaxy A56 5G**
+(model SM-A566E) and how we are building settings made just for this phone.
+
+> **Is it finished?** Not yet. The research part is done. The settings file made
+> for the A56 is the next step, and it needs tests on a real phone.
+> See [Project status](#project-status).
+
+---
+
+## The idea in one minute
+
+Your phone has a good camera **sensor** (the tiny chip that catches light).
+But a photo is not only the sensor. After you press the button, an app does a
+lot of math on the picture: it removes grain, makes dark parts brighter, fixes
+colors, and makes it sharp.
+
+- The **Samsung camera app** does this math in one way.
+- The **Google Camera app** (made for Google Pixel phones) does it in another way.
+  Many people like Google's way better, especially at night and against the sun.
+
+Google Camera is not made for Samsung phones, so people in the community make
+**modified versions** (called **ports** or **mods**). This project uses one
+of them, made by a developer known as **BSG**.
+
+A mod has many knobs you can turn, like the knobs on a radio. A **settings file**
+(also called an **XML** or **config**) is a saved list of knob positions. A good
+settings file for your exact phone is what makes the photos really good.
+
+**Our goal:** find the best knob positions for the Galaxy A56 and share them
+with everyone.
+
+---
+
+## What you need
+
+| Thing | Why |
+| --- | --- |
+| A Samsung Galaxy A56 5G (SM-A566E) | This project is only tested for this phone. |
+| About 350 MB of free space | The app is big. |
+| 10 minutes | To install and try it. |
+
+You do **not** need to root your phone. You do **not** need a computer.
+
+---
+
+## How to use it
+
+### Step 1 — Download the app
+
+1. On your phone, open this page:
+   <https://gcambrasil.com.br/samsung/a56/>
+2. Find **MGC_9.6.080_V42_scan3d.apk** (BSG GCam 9.6) and tap **Download**.
+
+> **Safety tip (optional, for curious people):** every file has a "fingerprint"
+> called a **SHA-256**. If even one tiny piece of the file changes, the
+> fingerprint changes too. The file we studied has this fingerprint:
+>
+> `ca3dd15576431c9272eba93af309f3a640a14c4188c9a5a313e448a2d7c27c4f`
+>
+> If yours is the same, you have exactly the same file we studied.
+
+### Step 2 — Install it
+
+1. Open the downloaded file (it ends in `.apk`).
+2. Android may say it does not allow apps from "unknown sources".
+   Tap **Settings** and turn on **Allow from this source**, then go back.
+3. Tap **Install**.
+
+> **Heads-up:** this app pretends to be Samsung's **3D Scanner** app (it uses the
+> same name inside the phone). That trick helps it see all of the phone's
+> cameras. Because of this, if you already have the real **3D Scanner** app, you
+> must uninstall it first. The two cannot live together.
+
+### Step 3 — Open it and allow access
+
+Open the new camera app. Say **Allow** to the camera, microphone, and photos
+questions. Take one test photo.
+
+> **Important:** this version was made for Android 15. The A56 can be on newer
+> Android (for example Android 17 with One UI 9). It may work, but this has
+> **not been tested yet**. If it closes by itself or shows errors, please tell us
+> (see [Help us](#help-us)).
+
+### Step 4 — Load a settings file (when it is ready)
+
+When the A56 settings file is ready, it will be in the [`configs/`](configs/) folder.
+To use it:
+
+1. Download the `.xml` file to your phone.
+2. Put it in this folder (use the **My Files** app):
+   **`Download/MGC_CONFIG/9.6.080/`**
+   (create the folders if they do not exist)
+3. Open the camera app, **double-tap the black area next to the shutter button**,
+   pick the file, and tap **Restore**.
+
+> Some websites say to use a folder named `GCam/Configs9`. **That is not the right
+> folder for this version.** We checked inside the app: version 9.6.080 reads
+> and saves settings in `Download/MGC_CONFIG/9.6.080/`.
+
+---
+
+## Project status
+
+| Step | Status |
+| --- | --- |
+| Look inside the app and write down what we found | ✅ Done — [technical analysis](docs/technical-analysis.md) |
+| Make a list of every knob the mod can turn | ✅ Done (53 knobs) — [knob catalog](docs/knob-catalog.md) |
+| Find where the app saves settings and what the file looks like | ✅ Done |
+| Get a "factory" settings file saved by the app on a real A56 | ⏳ Waiting for a tester |
+| Make the A56 settings file (main, wide, and selfie cameras) | ⏳ Next |
+| Test it with real photos (day, night, people, sunsets) | ⏳ Later |
+
+---
+
+## Help us
+
+The most helpful thing right now:
+
+1. Install the app (Steps 1–3).
+2. In the app's settings, find the option to **save the config**, and save one
+   called `factory` **without changing anything**.
+3. Send us the file it creates in `Download/MGC_CONFIG/9.6.080/`
+   (open an [issue](https://github.com/vcastw/gcam-a56/issues) and attach it).
+
+That file tells us exactly how this app writes each setting, so the A56 settings
+file we make will load correctly.
+
+Also tell us: did the app open? Did it take a photo? Which Android version do you have?
+
+---
+
+## Learn more
+
+- [How it works (simple explanation)](docs/how-it-works.md) — what happens inside the app, with no hard words.
+- [Knob catalog](docs/knob-catalog.md) — every setting the mod can change, and what it does.
+- [Technical analysis](docs/technical-analysis.md) — the details, for people who like them.
+- [For developers](docs/for-developers.md) — how to repeat our research on your own computer.
+
+---
+
+## What is in this repository (and what is not)
+
+**In it:** explanations, our own small research tools, and (later) settings files.
+
+**Not in it:** the camera app itself, or any part of it. Google Camera belongs to
+Google and the mod belongs to its author (BSG). We only link to where you can
+download it. This keeps the project honest and legal.
+
+## License
+
+Everything we wrote here uses the [MIT License](LICENSE): you can use it, copy it,
+and change it for free. The Google Camera app and the BSG mod are **not** covered
+by this license.
