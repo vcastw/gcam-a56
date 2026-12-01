@@ -104,6 +104,24 @@ To use it:
 
 ---
 
+## Privacy: switch off Google's telemetry
+
+We checked the app for spying. **We found no spy code from the mod's author or from
+unknown companies.** We did find Google's usual telemetry (usage statistics, crash
+reports, remote settings), the same as in the real Google Camera.
+
+All of it needs the internet, and the camera does not need the internet to take
+photos. So the simple fix is:
+
+1. Install a free firewall app: **RethinkDNS** or **NetGuard**.
+2. Block **Wi-Fi and mobile data** for the camera app (named **3D Scanner** inside your phone).
+3. In **Settings → Apps → the app → Permissions**, set **Location** to **Don't allow**.
+
+Full details, and why we do not make a "cleaned" copy of the app:
+[Privacy audit](docs/privacy-audit.md).
+
+---
+
 ## Project status
 
 | Step | Status |
@@ -111,6 +129,8 @@ To use it:
 | Look inside the app and write down what we found | ✅ Done — [technical analysis](docs/technical-analysis.md) |
 | Make a list of every knob the mod can turn | ✅ Done (53 knobs) — [knob catalog](docs/knob-catalog.md) |
 | Find where the app saves settings and what the file looks like | ✅ Done |
+| Check the app for telemetry and spying | ✅ Done — [privacy audit](docs/privacy-audit.md) |
+| Confirm with a firewall log on a real phone that nothing gets out | ⏳ Waiting for a tester |
 | Get a "factory" settings file saved by the app on a real A56 | ⏳ Waiting for a tester |
 | Make the A56 settings file (main, wide, and selfie cameras) | ⏳ Next |
 | Test it with real photos (day, night, people, sunsets) | ⏳ Later |
@@ -138,6 +158,7 @@ Also tell us: did the app open? Did it take a photo? Which Android version do yo
 
 - [How it works (simple explanation)](docs/how-it-works.md) — what happens inside the app, with no hard words.
 - [Knob catalog](docs/knob-catalog.md) — every setting the mod can change, and what it does.
+- [Privacy audit](docs/privacy-audit.md) — what the app sends to the internet, and how to stop it.
 - [Technical analysis](docs/technical-analysis.md) — the details, for people who like them.
 - [For developers](docs/for-developers.md) — how to repeat our research on your own computer.
 
